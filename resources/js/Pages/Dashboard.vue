@@ -3188,7 +3188,7 @@ onBeforeUnmount(() => {
                         class="panel log-section !rounded-3xl !border !border-white/[0.08] !bg-gradient-to-br from-[#19223a]/95 via-[#131a2e]/95 to-[#0f1525]/95 !shadow-[inset_0_1px_0_0_rgba(255,255,255,0.07),0_16px_40px_-14px_rgba(0,0,0,0.6)] backdrop-blur-md"
                     >
                         <div class="log-section-head">
-                            <h2>WARNING_TRIGGERS</h2>
+                            <h2>WARNING_TRIGGER</h2>
                             <p>Linked warnings & measured relay latency</p>
                             <span class="log-count"
                                 >{{

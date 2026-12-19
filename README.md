@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PCSS V3 — Video Test Lab
 
 PCSS V3 is a separate Laravel 12, Vue 3, Inertia, Tailwind CSS, and MySQL version of the crossing dashboard. Select a prerecorded project video from the dashboard's live preview to detect and track vehicles with an Ultralytics YOLO object-detection model and pedestrians with a pose/keypoint model. During analysis, the dashboard displays a live stream of annotated frames and synchronizes the roadside LED warning with detected pedestrian intervals. The completed annotated replay is also available. The separate Video Test page remains available for local video uploads. This is not a live camera connection.
@@ -54,3 +55,6 @@ Set these variables in `.env` to match your model and video:
 There is no video-duration limit. Project videos in `videos/` are processed in place; the separate Video Test upload is limited to 100 MB. Long clips can take hours to process and need enough disk space for the annotated replay. If PHP rejects uploads larger than 100 MB before Laravel sees them, increase `upload_max_filesize` and `post_max_size` in the active PHP configuration and restart Laragon. The processed replay does not include the source video's audio. Uploaded clips and results are kept under `storage/app/private/video-tests/`.
 
 The dashboard's simulation, logs, and MySQL seed data remain separate from video analysis. Run `php artisan test` to execute the feature tests.
+=======
+# pcss_v3
+>>>>>>> 272f20879b3991fcb89952cab893ef80de11dbc1
